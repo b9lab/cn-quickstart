@@ -1,0 +1,8 @@
+const AppProviders = composeProviders(
+    ToastProvider,
+    UserProvider,
+    TenantRegistrationProvider,
+    AppInstallProvider,
+    LicenseProvider,
+    CommentProvider       // add this
+);

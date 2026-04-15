@@ -1,0 +1,6 @@
+import { useCommentStore } from '../stores/commentStore';
+
+// inside the component:
+const { comments, fetchComments, addComment } = useCommentStore();
+const [showComments, setShowComments] = useState<string | null>(null);
+const [commentBody, setCommentBody] = useState('');
